@@ -42,3 +42,4 @@ bin/
 ### The database ###
 database.sqlite
 database.db
+/database-bench.db*
