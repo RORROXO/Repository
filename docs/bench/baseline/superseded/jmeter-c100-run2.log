@@ -1,0 +1,436 @@
+2026-11-30 14:59:37,297 INFO o.a.j.u.JMeterUtils: Setting Locale to en_EN
+2026-11-30 14:59:38,877 INFO o.a.j.JMeter: Loading user properties from: C:\Users\rorro\Documents\Codex\2026-11-30\ob\work\tools\jmeter\apache-jmeter-5.6.3\bin\user.properties
+2026-11-30 14:59:38,878 INFO o.a.j.JMeter: Loading system properties from: C:\Users\rorro\Documents\Codex\2026-11-30\ob\work\tools\jmeter\apache-jmeter-5.6.3\bin\system.properties
+2026-11-30 14:59:38,878 INFO o.a.j.JMeter: Setting JMeter property: threads=100
+2026-11-30 14:59:38,879 INFO o.a.j.JMeter: Setting JMeter property: ramp=5
+2026-11-30 14:59:38,883 INFO o.a.j.JMeter: Setting JMeter property: duration=60
+2026-11-30 14:59:38,883 INFO o.a.j.JMeter: Setting JMeter property: host=localhost
+2026-11-30 14:59:38,883 INFO o.a.j.JMeter: Setting JMeter property: port=7070
+2026-11-30 14:59:38,889 INFO o.a.j.JMeter: Copyright (c) 1998-2024 The Apache Software Foundation
+2026-11-30 14:59:38,889 INFO o.a.j.JMeter: Version 5.6.3
+2026-11-30 14:59:38,889 INFO o.a.j.JMeter: java.version=26.0.2.1
+2026-11-30 14:59:38,889 INFO o.a.j.JMeter: java.vm.name=OpenJDK 64-Bit Server VM
+2026-11-30 14:59:38,889 INFO o.a.j.JMeter: os.name=Windows 11
+2026-11-30 14:59:38,889 INFO o.a.j.JMeter: os.arch=amd64
+2026-11-30 14:59:38,889 INFO o.a.j.JMeter: os.version=10.0
+2026-11-30 14:59:38,890 INFO o.a.j.JMeter: file.encoding=UTF-8
+2026-11-30 14:59:38,890 INFO o.a.j.JMeter: java.awt.headless=true
+2026-11-30 14:59:38,890 INFO o.a.j.JMeter: Max memory     =1073741824
+2026-11-30 14:59:38,890 INFO o.a.j.JMeter: Available Processors =20
+2026-11-30 14:59:38,900 INFO o.a.j.JMeter: Default Locale=English (EN)
+2026-11-30 14:59:38,900 INFO o.a.j.JMeter: JMeter  Locale=English (EN)
+2026-11-30 14:59:38,901 INFO o.a.j.JMeter: JMeterHome=C:\Users\rorro\Documents\Codex\2026-11-30\ob\work\tools\jmeter\apache-jmeter-5.6.3
+2026-11-30 14:59:38,901 INFO o.a.j.JMeter: user.dir  =C:\Users\rorro\Downloads\03.architectures (2)\library
+2026-11-30 14:59:38,901 INFO o.a.j.JMeter: PWD       =C:\Users\rorro\Downloads\03.architectures (2)\library
+2026-11-30 14:59:38,902 INFO o.a.j.JMeter: IP: 10.186.19.11 Name: LAPTOP-4U2CE4EA FullName: LAPTOP-4U2CE4EA
+2026-11-30 14:59:38,909 INFO o.a.j.JMeter: Setting property 'jmeter.reportgenerator.outputdir' to:'C:\Users\rorro\Downloads\03.architectures (2)\library\docs\bench\baseline\report-c100-run2'
+2026-11-30 14:59:38,912 INFO o.a.j.s.FileServer: Default base='C:\Users\rorro\Downloads\03.architectures (2)\library'
+2026-11-30 14:59:38,913 INFO o.a.j.s.FileServer: Set new base='C:\Users\rorro\Downloads\03.architectures (2)\library\docs\bench'
+2026-11-30 14:59:39,060 INFO o.a.j.s.SaveService: Testplan (JMX) version: 2.2. Testlog (JTL) version: 2.2
+2026-11-30 14:59:39,071 INFO o.a.j.s.SaveService: Using SaveService properties version 5.0
+2026-11-30 14:59:39,073 INFO o.a.j.s.SaveService: Using SaveService properties file encoding UTF-8
+2026-11-30 14:59:39,075 INFO o.a.j.s.SaveService: Loading file: docs\bench\library.jmx
+2026-11-30 14:59:39,108 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/html is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-11-30 14:59:39,109 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for application/xhtml+xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-11-30 14:59:39,109 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for application/xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-11-30 14:59:39,109 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-11-30 14:59:39,109 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/vnd.wap.wml is org.apache.jmeter.protocol.http.parser.RegexpHTMLParser
+2026-11-30 14:59:39,109 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/css is org.apache.jmeter.protocol.http.parser.CssParser
+2026-11-30 14:59:39,127 INFO o.a.j.JMeter: Creating summariser <summary>
+2026-11-30 14:59:39,129 INFO o.a.j.r.d.ReportGenerator: ReportGenerator will use for Parsing the separator: ','
+2026-11-30 14:59:39,129 INFO o.a.j.r.d.ReportGenerator: Will generate report at end of test from  results file: docs/bench/baseline/results-c100-run2.jtl
+2026-11-30 14:59:39,130 INFO o.a.j.r.d.ReportGenerator: Reading report generator properties from: C:\Users\rorro\Documents\Codex\2026-11-30\ob\work\tools\jmeter\apache-jmeter-5.6.3\bin\reportgenerator.properties
+2026-11-30 14:59:39,130 INFO o.a.j.r.d.ReportGenerator: Merging with JMeter properties
+2026-11-30 14:59:39,132 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.temp_dir' not found, using default value 'temp' instead.
+2026-11-30 14:59:39,134 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.apdex_per_transaction' not found, using default value 'null' instead.
+2026-11-30 14:59:39,134 INFO o.a.j.r.c.ReportGeneratorConfiguration: apdex_per_transaction is empty, not APDEX per transaction customization
+2026-11-30 14:59:39,134 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.sample_filter' not found, using default value 'null' instead.
+2026-11-30 14:59:39,134 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.report_title' not found, using default value 'null' instead.
+2026-11-30 14:59:39,134 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.start_date' not found, using default value 'null' instead.
+2026-11-30 14:59:39,134 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.end_date' not found, using default value 'null' instead.
+2026-11-30 14:59:39,134 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.date_format' not found, using default value 'null' instead.
+2026-11-30 14:59:39,135 INFO o.a.j.r.c.ReportGeneratorConfiguration: Will use date range start date: null, end date: null
+2026-11-30 14:59:39,137 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.totalTPS.exclude_controllers' not found, using default value 'false' instead.
+2026-11-30 14:59:39,137 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.activeThreadsOverTime.exclude_controllers' not found, using default value 'false' instead.
+2026-11-30 14:59:39,137 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.timeVsThreads.exclude_controllers' not found, using default value 'false' instead.
+2026-11-30 14:59:39,137 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.responseTimeDistribution.exclude_controllers' not found, using default value 'false' instead.
+2026-11-30 14:59:39,137 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.transactionsPerSecond.exclude_controllers' not found, using default value 'false' instead.
+2026-11-30 14:59:39,137 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.responseTimePercentiles.exclude_controllers' not found, using default value 'false' instead.
+2026-11-30 14:59:39,137 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.responseTimePercentilesOverTime.exclude_controllers' not found, using default value 'false' instead.
+2026-11-30 14:59:39,137 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.responseTimesOverTime.exclude_controllers' not found, using default value 'false' instead.
+2026-11-30 14:59:39,137 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.connectTimeOverTime.exclude_controllers' not found, using default value 'false' instead.
+2026-11-30 14:59:39,137 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.latenciesOverTime.exclude_controllers' not found, using default value 'false' instead.
+2026-11-30 14:59:39,138 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.json.filters_only_sample_series' not found, using default value 'true' instead.
+2026-11-30 14:59:39,138 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.json.series_filter' not found, using default value '' instead.
+2026-11-30 14:59:39,138 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.json.show_controllers_only' not found, using default value 'false' instead.
+2026-11-30 14:59:39,138 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.html.filters_only_sample_series' not found, using default value 'true' instead.
+2026-11-30 14:59:39,138 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.html.series_filter' not found, using default value '' instead.
+2026-11-30 14:59:39,138 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.html.show_controllers_only' not found, using default value 'false' instead.
+2026-11-30 14:59:39,145 INFO o.a.j.e.StandardJMeterEngine: Running the test!
+2026-11-30 14:59:39,146 INFO o.a.j.s.SampleEvent: List of sample_variables: []
+2026-11-30 14:59:39,146 INFO o.a.j.s.SampleEvent: List of sample_variables: []
+2026-11-30 14:59:39,149 INFO o.a.j.e.u.CompoundVariable: Note: Function class names must contain the string: '.functions.'
+2026-11-30 14:59:39,149 INFO o.a.j.e.u.CompoundVariable: Note: Function class names must not contain the string: '.gui.'
+2026-11-30 14:59:39,200 INFO o.a.j.JMeter: Running test (1796061579200)
+2026-11-30 14:59:39,213 INFO o.a.j.e.StandardJMeterEngine: Starting ThreadGroup: 1 : REST API Thread Group
+2026-11-30 14:59:39,213 INFO o.a.j.e.StandardJMeterEngine: Starting 100 threads for group REST API Thread Group.
+2026-11-30 14:59:39,213 INFO o.a.j.e.StandardJMeterEngine: Thread will continue on error
+2026-11-30 14:59:39,214 INFO o.a.j.t.ThreadGroup: Starting thread group... number=1 threads=100 ramp-up=5 delayedStart=false
+2026-11-30 14:59:39,256 INFO o.a.j.t.ThreadGroup: Started thread group number 1
+2026-11-30 14:59:39,256 INFO o.a.j.e.StandardJMeterEngine: All thread groups have been started
+2026-11-30 14:59:39,281 INFO o.a.j.t.JMeterThread: Thread started: REST API Thread Group 1-1
+2026-11-30 14:59:39,283 INFO o.a.j.s.FileServer: Stored: book-ids.csv
+2026-11-30 14:59:39,307 INFO o.a.j.p.h.s.HTTPHCAbstractImpl: Local host = LAPTOP-4U2CE4EA
+2026-11-30 14:59:39,312 INFO o.a.j.p.h.s.HTTPHC4Impl: HTTP request retry count = 0
+2026-11-30 14:59:39,313 INFO o.a.j.s.SampleResult: Note: Sample TimeStamps are START times
+2026-11-30 14:59:39,313 INFO o.a.j.s.SampleResult: sampleresult.default.encoding is set to UTF-8
+2026-11-30 14:59:39,313 INFO o.a.j.s.SampleResult: sampleresult.useNanoTime=true
+2026-11-30 14:59:39,314 INFO o.a.j.s.SampleResult: sampleresult.nanoThreadSleep=5000
+2026-11-30 14:59:39,327 INFO o.a.j.t.JMeterThread: Thread started: REST API Thread Group 1-2
+2026-11-30 14:59:39,377 INFO o.a.j.t.JMeterThread: Thread started: REST API Thread Group 1-3
+2026-11-30 14:59:39,426 INFO o.a.j.t.JMeterThread: Thread started: REST API Thread Group 1-4
+2026-11-30 14:59:39,473 INFO o.a.j.t.JMeterThread: Thread started: REST API Thread Group 1-5
+2026-11-30 14:59:39,525 INFO o.a.j.t.JMeterThread: Thread started: REST API Thread Group 1-6
+2026-11-30 14:59:39,571 INFO o.a.j.t.JMeterThread: Thread started: REST API Thread Group 1-7
+2026-11-30 14:59:39,624 INFO o.a.j.t.JMeterThread: Thread started: REST API Thread Group 1-8
+2026-11-30 14:59:39,669 INFO o.a.j.t.JMeterThread: Thread started: REST API Thread Group 1-9
+2026-11-30 14:59:39,723 INFO o.a.j.t.JMeterThread: Thread started: REST API Thread Group 1-10
+2026-11-30 14:59:39,773 INFO o.a.j.t.JMeterThread: Thread started: REST API Thread Group 1-11
+2026-11-30 14:59:39,820 INFO o.a.j.t.JMeterThread: Thread started: REST API Thread Group 1-12
+2026-11-30 14:59:39,870 INFO o.a.j.t.JMeterThread: Thread started: REST API Thread Group 1-13
+2026-11-30 14:59:39,918 INFO o.a.j.t.JMeterThread: Thread started: REST API Thread Group 1-14
+2026-11-30 14:59:39,968 INFO o.a.j.t.JMeterThread: Thread started: REST API Thread Group 1-15
+2026-11-30 14:59:40,018 INFO o.a.j.t.JMeterThread: Thread started: REST API Thread Group 1-16
+2026-11-30 14:59:40,068 INFO o.a.j.t.JMeterThread: Thread started: REST API Thread Group 1-17
+2026-11-30 14:59:40,115 INFO o.a.j.t.JMeterThread: Thread started: REST API Thread Group 1-18
+2026-11-30 14:59:40,167 INFO o.a.j.t.JMeterThread: Thread started: REST API Thread Group 1-19
+2026-11-30 14:59:40,217 INFO o.a.j.t.JMeterThread: Thread started: REST API Thread Group 1-20
+2026-11-30 14:59:40,267 INFO o.a.j.t.JMeterThread: Thread started: REST API Thread Group 1-21
+2026-11-30 14:59:40,317 INFO o.a.j.t.JMeterThread: Thread started: REST API Thread Group 1-22
+2026-11-30 14:59:40,363 INFO o.a.j.t.JMeterThread: Thread started: REST API Thread Group 1-23
+2026-11-30 14:59:40,414 INFO o.a.j.t.JMeterThread: Thread started: REST API Thread Group 1-24
+2026-11-30 14:59:40,463 INFO o.a.j.t.JMeterThread: Thread started: REST API Thread Group 1-25
+2026-11-30 14:59:40,511 INFO o.a.j.t.JMeterThread: Thread started: REST API Thread Group 1-26
+2026-11-30 14:59:40,563 INFO o.a.j.t.JMeterThread: Thread started: REST API Thread Group 1-27
+2026-11-30 14:59:40,614 INFO o.a.j.t.JMeterThread: Thread started: REST API Thread Group 1-28
+2026-11-30 14:59:40,662 INFO o.a.j.t.JMeterThread: Thread started: REST API Thread Group 1-29
+2026-11-30 14:59:40,713 INFO o.a.j.t.JMeterThread: Thread started: REST API Thread Group 1-30
+2026-11-30 14:59:40,762 INFO o.a.j.t.JMeterThread: Thread started: REST API Thread Group 1-31
+2026-11-30 14:59:40,808 INFO o.a.j.t.JMeterThread: Thread started: REST API Thread Group 1-32
+2026-11-30 14:59:40,860 INFO o.a.j.t.JMeterThread: Thread started: REST API Thread Group 1-33
+2026-11-30 14:59:40,913 INFO o.a.j.t.JMeterThread: Thread started: REST API Thread Group 1-34
+2026-11-30 14:59:40,956 INFO o.a.j.t.JMeterThread: Thread started: REST API Thread Group 1-35
+2026-11-30 14:59:41,012 INFO o.a.j.t.JMeterThread: Thread started: REST API Thread Group 1-36
+2026-11-30 14:59:41,062 INFO o.a.j.t.JMeterThread: Thread started: REST API Thread Group 1-37
+2026-11-30 14:59:41,110 INFO o.a.j.t.JMeterThread: Thread started: REST API Thread Group 1-38
+2026-11-30 14:59:41,162 INFO o.a.j.t.JMeterThread: Thread started: REST API Thread Group 1-39
+2026-11-30 14:59:41,208 INFO o.a.j.t.JMeterThread: Thread started: REST API Thread Group 1-40
+2026-11-30 14:59:41,260 INFO o.a.j.t.JMeterThread: Thread started: REST API Thread Group 1-41
+2026-11-30 14:59:41,310 INFO o.a.j.t.JMeterThread: Thread started: REST API Thread Group 1-42
+2026-11-30 14:59:41,359 INFO o.a.j.t.JMeterThread: Thread started: REST API Thread Group 1-43
+2026-11-30 14:59:41,407 INFO o.a.j.t.JMeterThread: Thread started: REST API Thread Group 1-44
+2026-11-30 14:59:41,459 INFO o.a.j.t.JMeterThread: Thread started: REST API Thread Group 1-45
+2026-11-30 14:59:41,522 INFO o.a.j.t.JMeterThread: Thread started: REST API Thread Group 1-46
+2026-11-30 14:59:41,559 INFO o.a.j.t.JMeterThread: Thread started: REST API Thread Group 1-47
+2026-11-30 14:59:41,607 INFO o.a.j.t.JMeterThread: Thread started: REST API Thread Group 1-48
+2026-11-30 14:59:41,658 INFO o.a.j.t.JMeterThread: Thread started: REST API Thread Group 1-49
+2026-11-30 14:59:41,708 INFO o.a.j.t.JMeterThread: Thread started: REST API Thread Group 1-50
+2026-11-30 14:59:41,756 INFO o.a.j.t.JMeterThread: Thread started: REST API Thread Group 1-51
+2026-11-30 14:59:41,804 INFO o.a.j.t.JMeterThread: Thread started: REST API Thread Group 1-52
+2026-11-30 14:59:41,855 INFO o.a.j.t.JMeterThread: Thread started: REST API Thread Group 1-53
+2026-11-30 14:59:41,908 INFO o.a.j.t.JMeterThread: Thread started: REST API Thread Group 1-54
+2026-11-30 14:59:41,955 INFO o.a.j.t.JMeterThread: Thread started: REST API Thread Group 1-55
+2026-11-30 14:59:42,005 INFO o.a.j.t.JMeterThread: Thread started: REST API Thread Group 1-56
+2026-11-30 14:59:42,049 INFO o.a.j.t.JMeterThread: Thread started: REST API Thread Group 1-57
+2026-11-30 14:59:42,104 INFO o.a.j.t.JMeterThread: Thread started: REST API Thread Group 1-58
+2026-11-30 14:59:42,155 INFO o.a.j.t.JMeterThread: Thread started: REST API Thread Group 1-59
+2026-11-30 14:59:42,203 INFO o.a.j.t.JMeterThread: Thread started: REST API Thread Group 1-60
+2026-11-30 14:59:42,256 INFO o.a.j.t.JMeterThread: Thread started: REST API Thread Group 1-61
+2026-11-30 14:59:42,302 INFO o.a.j.t.JMeterThread: Thread started: REST API Thread Group 1-62
+2026-11-30 14:59:42,353 INFO o.a.j.t.JMeterThread: Thread started: REST API Thread Group 1-63
+2026-11-30 14:59:42,403 INFO o.a.j.t.JMeterThread: Thread started: REST API Thread Group 1-64
+2026-11-30 14:59:42,452 INFO o.a.j.t.JMeterThread: Thread started: REST API Thread Group 1-65
+2026-11-30 14:59:42,500 INFO o.a.j.t.JMeterThread: Thread started: REST API Thread Group 1-66
+2026-11-30 14:59:42,554 INFO o.a.j.t.JMeterThread: Thread started: REST API Thread Group 1-67
+2026-11-30 14:59:42,600 INFO o.a.j.t.JMeterThread: Thread started: REST API Thread Group 1-68
+2026-11-30 14:59:42,649 INFO o.a.j.t.JMeterThread: Thread started: REST API Thread Group 1-69
+2026-11-30 14:59:42,699 INFO o.a.j.t.JMeterThread: Thread started: REST API Thread Group 1-70
+2026-11-30 14:59:42,750 INFO o.a.j.t.JMeterThread: Thread started: REST API Thread Group 1-71
+2026-11-30 14:59:42,800 INFO o.a.j.t.JMeterThread: Thread started: REST API Thread Group 1-72
+2026-11-30 14:59:42,846 INFO o.a.j.t.JMeterThread: Thread started: REST API Thread Group 1-73
+2026-11-30 14:59:42,898 INFO o.a.j.t.JMeterThread: Thread started: REST API Thread Group 1-74
+2026-11-30 14:59:42,947 INFO o.a.j.t.JMeterThread: Thread started: REST API Thread Group 1-75
+2026-11-30 14:59:42,991 INFO o.a.j.t.JMeterThread: Thread started: REST API Thread Group 1-76
+2026-11-30 14:59:43,042 INFO o.a.j.t.JMeterThread: Thread started: REST API Thread Group 1-77
+2026-11-30 14:59:43,094 INFO o.a.j.t.JMeterThread: Thread started: REST API Thread Group 1-78
+2026-11-30 14:59:43,142 INFO o.a.j.t.JMeterThread: Thread started: REST API Thread Group 1-79
+2026-11-30 14:59:43,192 INFO o.a.j.t.JMeterThread: Thread started: REST API Thread Group 1-80
+2026-11-30 14:59:43,244 INFO o.a.j.t.JMeterThread: Thread started: REST API Thread Group 1-81
+2026-11-30 14:59:43,293 INFO o.a.j.t.JMeterThread: Thread started: REST API Thread Group 1-82
+2026-11-30 14:59:43,343 INFO o.a.j.t.JMeterThread: Thread started: REST API Thread Group 1-83
+2026-11-30 14:59:43,394 INFO o.a.j.t.JMeterThread: Thread started: REST API Thread Group 1-84
+2026-11-30 14:59:43,438 INFO o.a.j.t.JMeterThread: Thread started: REST API Thread Group 1-85
+2026-11-30 14:59:43,488 INFO o.a.j.t.JMeterThread: Thread started: REST API Thread Group 1-86
+2026-11-30 14:59:43,537 INFO o.a.j.t.JMeterThread: Thread started: REST API Thread Group 1-87
+2026-11-30 14:59:43,592 INFO o.a.j.t.JMeterThread: Thread started: REST API Thread Group 1-88
+2026-11-30 14:59:43,642 INFO o.a.j.t.JMeterThread: Thread started: REST API Thread Group 1-89
+2026-11-30 14:59:43,692 INFO o.a.j.t.JMeterThread: Thread started: REST API Thread Group 1-90
+2026-11-30 14:59:43,742 INFO o.a.j.t.JMeterThread: Thread started: REST API Thread Group 1-91
+2026-11-30 14:59:43,792 INFO o.a.j.t.JMeterThread: Thread started: REST API Thread Group 1-92
+2026-11-30 14:59:43,842 INFO o.a.j.t.JMeterThread: Thread started: REST API Thread Group 1-93
+2026-11-30 14:59:43,885 INFO o.a.j.t.JMeterThread: Thread started: REST API Thread Group 1-94
+2026-11-30 14:59:43,942 INFO o.a.j.t.JMeterThread: Thread started: REST API Thread Group 1-95
+2026-11-30 14:59:43,991 INFO o.a.j.t.JMeterThread: Thread started: REST API Thread Group 1-96
+2026-11-30 14:59:44,041 INFO o.a.j.t.JMeterThread: Thread started: REST API Thread Group 1-97
+2026-11-30 14:59:44,087 INFO o.a.j.t.JMeterThread: Thread started: REST API Thread Group 1-98
+2026-11-30 14:59:44,139 INFO o.a.j.t.JMeterThread: Thread started: REST API Thread Group 1-99
+2026-11-30 14:59:44,190 INFO o.a.j.t.JMeterThread: Thread started: REST API Thread Group 1-100
+2026-11-30 15:00:00,039 INFO o.a.j.r.Summariser: summary +    383 in 00:00:21 =   18.4/s Avg:  2244 Min:     0 Max: 17056 Err:     0 (0.00%) Active: 100 Started: 100 Finished: 0
+2026-11-30 15:00:30,043 INFO o.a.j.r.Summariser: summary +    653 in 00:00:30 =   21.8/s Avg:  5461 Min:     0 Max: 19089 Err:     0 (0.00%) Active: 100 Started: 100 Finished: 0
+2026-11-30 15:00:30,043 INFO o.a.j.r.Summariser: summary =   1036 in 00:00:51 =   20.4/s Avg:  4271 Min:     0 Max: 19089 Err:     0 (0.00%)
+2026-11-30 15:00:39,652 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: REST API Thread Group 1-20
+2026-11-30 15:00:39,652 INFO o.a.j.t.JMeterThread: Thread finished: REST API Thread Group 1-20
+2026-11-30 15:00:39,680 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: REST API Thread Group 1-21
+2026-11-30 15:00:39,680 INFO o.a.j.t.JMeterThread: Thread finished: REST API Thread Group 1-21
+2026-11-30 15:00:39,793 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: REST API Thread Group 1-10
+2026-11-30 15:00:39,793 INFO o.a.j.t.JMeterThread: Thread finished: REST API Thread Group 1-10
+2026-11-30 15:00:39,973 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: REST API Thread Group 1-22
+2026-11-30 15:00:39,973 INFO o.a.j.t.JMeterThread: Thread finished: REST API Thread Group 1-22
+2026-11-30 15:00:40,043 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: REST API Thread Group 1-7
+2026-11-30 15:00:40,043 INFO o.a.j.t.JMeterThread: Thread finished: REST API Thread Group 1-7
+2026-11-30 15:00:40,070 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: REST API Thread Group 1-12
+2026-11-30 15:00:40,070 INFO o.a.j.t.JMeterThread: Thread finished: REST API Thread Group 1-12
+2026-11-30 15:00:40,199 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: REST API Thread Group 1-17
+2026-11-30 15:00:40,199 INFO o.a.j.t.JMeterThread: Thread finished: REST API Thread Group 1-17
+2026-11-30 15:00:40,451 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: REST API Thread Group 1-18
+2026-11-30 15:00:40,451 INFO o.a.j.t.JMeterThread: Thread finished: REST API Thread Group 1-18
+2026-11-30 15:00:40,678 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: REST API Thread Group 1-11
+2026-11-30 15:00:40,678 INFO o.a.j.t.JMeterThread: Thread finished: REST API Thread Group 1-11
+2026-11-30 15:00:40,826 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: REST API Thread Group 1-26
+2026-11-30 15:00:40,826 INFO o.a.j.t.JMeterThread: Thread finished: REST API Thread Group 1-26
+2026-11-30 15:00:40,837 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: REST API Thread Group 1-15
+2026-11-30 15:00:40,837 INFO o.a.j.t.JMeterThread: Thread finished: REST API Thread Group 1-15
+2026-11-30 15:00:40,931 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: REST API Thread Group 1-37
+2026-11-30 15:00:40,931 INFO o.a.j.t.JMeterThread: Thread finished: REST API Thread Group 1-37
+2026-11-30 15:00:41,150 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: REST API Thread Group 1-13
+2026-11-30 15:00:41,150 INFO o.a.j.t.JMeterThread: Thread finished: REST API Thread Group 1-13
+2026-11-30 15:00:41,385 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: REST API Thread Group 1-41
+2026-11-30 15:00:41,385 INFO o.a.j.t.JMeterThread: Thread finished: REST API Thread Group 1-41
+2026-11-30 15:00:41,397 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: REST API Thread Group 1-33
+2026-11-30 15:00:41,397 INFO o.a.j.t.JMeterThread: Thread finished: REST API Thread Group 1-33
+2026-11-30 15:00:41,510 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: REST API Thread Group 1-8
+2026-11-30 15:00:41,510 INFO o.a.j.t.JMeterThread: Thread finished: REST API Thread Group 1-8
+2026-11-30 15:00:41,604 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: REST API Thread Group 1-36
+2026-11-30 15:00:41,604 INFO o.a.j.t.JMeterThread: Thread finished: REST API Thread Group 1-36
+2026-11-30 15:00:41,614 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: REST API Thread Group 1-42
+2026-11-30 15:00:41,614 INFO o.a.j.t.JMeterThread: Thread finished: REST API Thread Group 1-42
+2026-11-30 15:00:41,642 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: REST API Thread Group 1-34
+2026-11-30 15:00:41,642 INFO o.a.j.t.JMeterThread: Thread finished: REST API Thread Group 1-34
+2026-11-30 15:00:41,671 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: REST API Thread Group 1-28
+2026-11-30 15:00:41,671 INFO o.a.j.t.JMeterThread: Thread finished: REST API Thread Group 1-28
+2026-11-30 15:00:41,701 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: REST API Thread Group 1-27
+2026-11-30 15:00:41,701 INFO o.a.j.t.JMeterThread: Thread finished: REST API Thread Group 1-27
+2026-11-30 15:00:41,756 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: REST API Thread Group 1-19
+2026-11-30 15:00:41,756 INFO o.a.j.t.JMeterThread: Thread finished: REST API Thread Group 1-19
+2026-11-30 15:00:41,822 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: REST API Thread Group 1-38
+2026-11-30 15:00:41,822 INFO o.a.j.t.JMeterThread: Thread finished: REST API Thread Group 1-38
+2026-11-30 15:00:41,914 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: REST API Thread Group 1-39
+2026-11-30 15:00:41,914 INFO o.a.j.t.JMeterThread: Thread finished: REST API Thread Group 1-39
+2026-11-30 15:00:42,065 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: REST API Thread Group 1-23
+2026-11-30 15:00:42,066 INFO o.a.j.t.JMeterThread: Thread finished: REST API Thread Group 1-23
+2026-11-30 15:00:42,157 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: REST API Thread Group 1-31
+2026-11-30 15:00:42,157 INFO o.a.j.t.JMeterThread: Thread finished: REST API Thread Group 1-31
+2026-11-30 15:00:42,187 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: REST API Thread Group 1-46
+2026-11-30 15:00:42,187 INFO o.a.j.t.JMeterThread: Thread finished: REST API Thread Group 1-46
+2026-11-30 15:00:42,212 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: REST API Thread Group 1-30
+2026-11-30 15:00:42,212 INFO o.a.j.t.JMeterThread: Thread finished: REST API Thread Group 1-30
+2026-11-30 15:00:42,303 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: REST API Thread Group 1-29
+2026-11-30 15:00:42,303 INFO o.a.j.t.JMeterThread: Thread finished: REST API Thread Group 1-29
+2026-11-30 15:00:42,349 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: REST API Thread Group 1-35
+2026-11-30 15:00:42,349 INFO o.a.j.t.JMeterThread: Thread finished: REST API Thread Group 1-35
+2026-11-30 15:00:42,611 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: REST API Thread Group 1-48
+2026-11-30 15:00:42,611 INFO o.a.j.t.JMeterThread: Thread finished: REST API Thread Group 1-48
+2026-11-30 15:00:42,692 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: REST API Thread Group 1-57
+2026-11-30 15:00:42,692 INFO o.a.j.t.JMeterThread: Thread finished: REST API Thread Group 1-57
+2026-11-30 15:00:42,698 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: REST API Thread Group 1-1
+2026-11-30 15:00:42,698 INFO o.a.j.t.JMeterThread: Thread finished: REST API Thread Group 1-1
+2026-11-30 15:00:42,741 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: REST API Thread Group 1-14
+2026-11-30 15:00:42,742 INFO o.a.j.t.JMeterThread: Thread finished: REST API Thread Group 1-14
+2026-11-30 15:00:42,801 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: REST API Thread Group 1-56
+2026-11-30 15:00:42,801 INFO o.a.j.t.JMeterThread: Thread finished: REST API Thread Group 1-56
+2026-11-30 15:00:42,882 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: REST API Thread Group 1-75
+2026-11-30 15:00:42,882 INFO o.a.j.t.JMeterThread: Thread finished: REST API Thread Group 1-75
+2026-11-30 15:00:42,933 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: REST API Thread Group 1-25
+2026-11-30 15:00:42,933 INFO o.a.j.t.JMeterThread: Thread finished: REST API Thread Group 1-25
+2026-11-30 15:00:42,940 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: REST API Thread Group 1-24
+2026-11-30 15:00:42,940 INFO o.a.j.t.JMeterThread: Thread finished: REST API Thread Group 1-24
+2026-11-30 15:00:43,067 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: REST API Thread Group 1-68
+2026-11-30 15:00:43,067 INFO o.a.j.t.JMeterThread: Thread finished: REST API Thread Group 1-68
+2026-11-30 15:00:43,131 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: REST API Thread Group 1-44
+2026-11-30 15:00:43,131 INFO o.a.j.t.JMeterThread: Thread finished: REST API Thread Group 1-44
+2026-11-30 15:00:43,170 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: REST API Thread Group 1-32
+2026-11-30 15:00:43,170 INFO o.a.j.t.JMeterThread: Thread finished: REST API Thread Group 1-32
+2026-11-30 15:00:43,227 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: REST API Thread Group 1-49
+2026-11-30 15:00:43,228 INFO o.a.j.t.JMeterThread: Thread finished: REST API Thread Group 1-49
+2026-11-30 15:00:43,283 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: REST API Thread Group 1-40
+2026-11-30 15:00:43,284 INFO o.a.j.t.JMeterThread: Thread finished: REST API Thread Group 1-40
+2026-11-30 15:00:43,343 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: REST API Thread Group 1-59
+2026-11-30 15:00:43,344 INFO o.a.j.t.JMeterThread: Thread finished: REST API Thread Group 1-59
+2026-11-30 15:00:43,369 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: REST API Thread Group 1-16
+2026-11-30 15:00:43,369 INFO o.a.j.t.JMeterThread: Thread finished: REST API Thread Group 1-16
+2026-11-30 15:00:43,569 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: REST API Thread Group 1-65
+2026-11-30 15:00:43,570 INFO o.a.j.t.JMeterThread: Thread finished: REST API Thread Group 1-65
+2026-11-30 15:00:43,688 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: REST API Thread Group 1-45
+2026-11-30 15:00:43,688 INFO o.a.j.t.JMeterThread: Thread finished: REST API Thread Group 1-45
+2026-11-30 15:00:43,755 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: REST API Thread Group 1-47
+2026-11-30 15:00:43,755 INFO o.a.j.t.JMeterThread: Thread finished: REST API Thread Group 1-47
+2026-11-30 15:00:43,795 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: REST API Thread Group 1-50
+2026-11-30 15:00:43,795 INFO o.a.j.t.JMeterThread: Thread finished: REST API Thread Group 1-50
+2026-11-30 15:00:43,902 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: REST API Thread Group 1-54
+2026-11-30 15:00:43,902 INFO o.a.j.t.JMeterThread: Thread finished: REST API Thread Group 1-54
+2026-11-30 15:00:43,982 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: REST API Thread Group 1-66
+2026-11-30 15:00:43,984 INFO o.a.j.t.JMeterThread: Thread finished: REST API Thread Group 1-66
+2026-11-30 15:00:44,153 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: REST API Thread Group 1-70
+2026-11-30 15:00:44,153 INFO o.a.j.t.JMeterThread: Thread finished: REST API Thread Group 1-70
+2026-11-30 15:00:44,165 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: REST API Thread Group 1-76
+2026-11-30 15:00:44,165 INFO o.a.j.t.JMeterThread: Thread finished: REST API Thread Group 1-76
+2026-11-30 15:00:44,178 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: REST API Thread Group 1-74
+2026-11-30 15:00:44,178 INFO o.a.j.t.JMeterThread: Thread finished: REST API Thread Group 1-74
+2026-11-30 15:00:44,200 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: REST API Thread Group 1-55
+2026-11-30 15:00:44,200 INFO o.a.j.t.JMeterThread: Thread finished: REST API Thread Group 1-55
+2026-11-30 15:00:44,311 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: REST API Thread Group 1-43
+2026-11-30 15:00:44,311 INFO o.a.j.t.JMeterThread: Thread finished: REST API Thread Group 1-43
+2026-11-30 15:00:44,348 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: REST API Thread Group 1-71
+2026-11-30 15:00:44,349 INFO o.a.j.t.JMeterThread: Thread finished: REST API Thread Group 1-71
+2026-11-30 15:00:44,413 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: REST API Thread Group 1-78
+2026-11-30 15:00:44,413 INFO o.a.j.t.JMeterThread: Thread finished: REST API Thread Group 1-78
+2026-11-30 15:00:44,426 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: REST API Thread Group 1-89
+2026-11-30 15:00:44,427 INFO o.a.j.t.JMeterThread: Thread finished: REST API Thread Group 1-89
+2026-11-30 15:00:44,444 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: REST API Thread Group 1-85
+2026-11-30 15:00:44,444 INFO o.a.j.t.JMeterThread: Thread finished: REST API Thread Group 1-85
+2026-11-30 15:00:44,459 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: REST API Thread Group 1-82
+2026-11-30 15:00:44,459 INFO o.a.j.t.JMeterThread: Thread finished: REST API Thread Group 1-82
+2026-11-30 15:00:44,482 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: REST API Thread Group 1-67
+2026-11-30 15:00:44,482 INFO o.a.j.t.JMeterThread: Thread finished: REST API Thread Group 1-67
+2026-11-30 15:00:44,517 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: REST API Thread Group 1-60
+2026-11-30 15:00:44,517 INFO o.a.j.t.JMeterThread: Thread finished: REST API Thread Group 1-60
+2026-11-30 15:00:44,519 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: REST API Thread Group 1-69
+2026-11-30 15:00:44,519 INFO o.a.j.t.JMeterThread: Thread finished: REST API Thread Group 1-69
+2026-11-30 15:00:44,614 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: REST API Thread Group 1-72
+2026-11-30 15:00:44,614 INFO o.a.j.t.JMeterThread: Thread finished: REST API Thread Group 1-72
+2026-11-30 15:00:44,721 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: REST API Thread Group 1-61
+2026-11-30 15:00:44,721 INFO o.a.j.t.JMeterThread: Thread finished: REST API Thread Group 1-61
+2026-11-30 15:00:44,735 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: REST API Thread Group 1-53
+2026-11-30 15:00:44,735 INFO o.a.j.t.JMeterThread: Thread finished: REST API Thread Group 1-53
+2026-11-30 15:00:44,784 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: REST API Thread Group 1-62
+2026-11-30 15:00:44,784 INFO o.a.j.t.JMeterThread: Thread finished: REST API Thread Group 1-62
+2026-11-30 15:00:44,802 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: REST API Thread Group 1-64
+2026-11-30 15:00:44,802 INFO o.a.j.t.JMeterThread: Thread finished: REST API Thread Group 1-64
+2026-11-30 15:00:44,807 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: REST API Thread Group 1-58
+2026-11-30 15:00:44,807 INFO o.a.j.t.JMeterThread: Thread finished: REST API Thread Group 1-58
+2026-11-30 15:00:44,834 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: REST API Thread Group 1-98
+2026-11-30 15:00:44,834 INFO o.a.j.t.JMeterThread: Thread finished: REST API Thread Group 1-98
+2026-11-30 15:00:44,846 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: REST API Thread Group 1-90
+2026-11-30 15:00:44,846 INFO o.a.j.t.JMeterThread: Thread finished: REST API Thread Group 1-90
+2026-11-30 15:00:44,866 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: REST API Thread Group 1-100
+2026-11-30 15:00:44,866 INFO o.a.j.t.JMeterThread: Thread finished: REST API Thread Group 1-100
+2026-11-30 15:00:44,967 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: REST API Thread Group 1-91
+2026-11-30 15:00:44,967 INFO o.a.j.t.JMeterThread: Thread finished: REST API Thread Group 1-91
+2026-11-30 15:00:44,984 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: REST API Thread Group 1-87
+2026-11-30 15:00:44,984 INFO o.a.j.t.JMeterThread: Thread finished: REST API Thread Group 1-87
+2026-11-30 15:00:44,987 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: REST API Thread Group 1-73
+2026-11-30 15:00:44,987 INFO o.a.j.t.JMeterThread: Thread finished: REST API Thread Group 1-73
+2026-11-30 15:00:44,991 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: REST API Thread Group 1-80
+2026-11-30 15:00:44,991 INFO o.a.j.t.JMeterThread: Thread finished: REST API Thread Group 1-80
+2026-11-30 15:00:45,015 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: REST API Thread Group 1-77
+2026-11-30 15:00:45,015 INFO o.a.j.t.JMeterThread: Thread finished: REST API Thread Group 1-77
+2026-11-30 15:00:45,019 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: REST API Thread Group 1-79
+2026-11-30 15:00:45,019 INFO o.a.j.t.JMeterThread: Thread finished: REST API Thread Group 1-79
+2026-11-30 15:00:45,050 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: REST API Thread Group 1-92
+2026-11-30 15:00:45,050 INFO o.a.j.t.JMeterThread: Thread finished: REST API Thread Group 1-92
+2026-11-30 15:00:45,057 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: REST API Thread Group 1-51
+2026-11-30 15:00:45,057 INFO o.a.j.t.JMeterThread: Thread finished: REST API Thread Group 1-51
+2026-11-30 15:00:45,064 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: REST API Thread Group 1-52
+2026-11-30 15:00:45,065 INFO o.a.j.t.JMeterThread: Thread finished: REST API Thread Group 1-52
+2026-11-30 15:00:45,104 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: REST API Thread Group 1-99
+2026-11-30 15:00:45,104 INFO o.a.j.t.JMeterThread: Thread finished: REST API Thread Group 1-99
+2026-11-30 15:00:45,114 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: REST API Thread Group 1-88
+2026-11-30 15:00:45,115 INFO o.a.j.t.JMeterThread: Thread finished: REST API Thread Group 1-88
+2026-11-30 15:00:45,136 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: REST API Thread Group 1-63
+2026-11-30 15:00:45,136 INFO o.a.j.t.JMeterThread: Thread finished: REST API Thread Group 1-63
+2026-11-30 15:00:45,160 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: REST API Thread Group 1-83
+2026-11-30 15:00:45,160 INFO o.a.j.t.JMeterThread: Thread finished: REST API Thread Group 1-83
+2026-11-30 15:00:45,168 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: REST API Thread Group 1-81
+2026-11-30 15:00:45,168 INFO o.a.j.t.JMeterThread: Thread finished: REST API Thread Group 1-81
+2026-11-30 15:00:45,213 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: REST API Thread Group 1-84
+2026-11-30 15:00:45,213 INFO o.a.j.t.JMeterThread: Thread finished: REST API Thread Group 1-84
+2026-11-30 15:00:45,247 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: REST API Thread Group 1-86
+2026-11-30 15:00:45,247 INFO o.a.j.t.JMeterThread: Thread finished: REST API Thread Group 1-86
+2026-11-30 15:00:45,258 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: REST API Thread Group 1-95
+2026-11-30 15:00:45,258 INFO o.a.j.t.JMeterThread: Thread finished: REST API Thread Group 1-95
+2026-11-30 15:00:45,269 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: REST API Thread Group 1-97
+2026-11-30 15:00:45,269 INFO o.a.j.t.JMeterThread: Thread finished: REST API Thread Group 1-97
+2026-11-30 15:00:45,292 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: REST API Thread Group 1-94
+2026-11-30 15:00:45,293 INFO o.a.j.t.JMeterThread: Thread finished: REST API Thread Group 1-94
+2026-11-30 15:00:45,323 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: REST API Thread Group 1-93
+2026-11-30 15:00:45,323 INFO o.a.j.t.JMeterThread: Thread finished: REST API Thread Group 1-93
+2026-11-30 15:00:45,342 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: REST API Thread Group 1-3
+2026-11-30 15:00:45,342 INFO o.a.j.t.JMeterThread: Thread finished: REST API Thread Group 1-3
+2026-11-30 15:00:45,352 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: REST API Thread Group 1-2
+2026-11-30 15:00:45,352 INFO o.a.j.t.JMeterThread: Thread finished: REST API Thread Group 1-2
+2026-11-30 15:00:45,358 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: REST API Thread Group 1-96
+2026-11-30 15:00:45,358 INFO o.a.j.t.JMeterThread: Thread finished: REST API Thread Group 1-96
+2026-11-30 15:00:45,378 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: REST API Thread Group 1-5
+2026-11-30 15:00:45,378 INFO o.a.j.t.JMeterThread: Thread finished: REST API Thread Group 1-5
+2026-11-30 15:00:45,404 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: REST API Thread Group 1-4
+2026-11-30 15:00:45,404 INFO o.a.j.t.JMeterThread: Thread finished: REST API Thread Group 1-4
+2026-11-30 15:00:45,419 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: REST API Thread Group 1-9
+2026-11-30 15:00:45,419 INFO o.a.j.t.JMeterThread: Thread finished: REST API Thread Group 1-9
+2026-11-30 15:00:45,425 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: REST API Thread Group 1-6
+2026-11-30 15:00:45,425 INFO o.a.j.t.JMeterThread: Thread finished: REST API Thread Group 1-6
+2026-11-30 15:00:45,426 INFO o.a.j.e.StandardJMeterEngine: Notifying test listeners of end of test
+2026-11-30 15:00:45,426 INFO o.a.j.s.FileServer: Close: book-ids.csv
+2026-11-30 15:00:45,428 INFO o.a.j.r.Summariser: summary +    204 in 00:00:15 =   13.3/s Avg:  8548 Min:     0 Max: 18363 Err:     0 (0.00%) Active: 0 Started: 100 Finished: 100
+2026-11-30 15:00:45,428 INFO o.a.j.r.Summariser: summary =   1240 in 00:01:06 =   18.7/s Avg:  4975 Min:     0 Max: 19089 Err:     0 (0.00%)
+2026-11-30 15:00:45,428 INFO o.a.j.JMeter: Generating Dashboard
+2026-11-30 15:00:45,428 INFO o.a.j.r.d.ReportGenerator: Flushing result collector before report Generation
+2026-11-30 15:00:45,437 INFO o.a.j.r.p.NormalizerSampleConsumer: Using format, 'ms', to parse timeStamp field
+2026-11-30 15:00:53,540 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.AggregateConsumer#stopProducing(): beginDate produced 0 samples
+2026-11-30 15:00:53,540 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.AggregateConsumer#stopProducing(): endDate produced 0 samples
+2026-11-30 15:00:53,542 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.ApdexSummaryConsumer#stopProducing(): apdexSummary produced 0 samples
+2026-11-30 15:00:53,542 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.RequestsSummaryConsumer#stopProducing(): requestsSummary produced 0 samples
+2026-11-30 15:00:53,549 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.StatisticsSummaryConsumer#stopProducing(): statisticsSummary produced 0 samples
+2026-11-30 15:00:53,551 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.Top5ErrorsBySamplerConsumer#stopProducing(): top5ErrorsBySampler produced 0 samples
+2026-11-30 15:00:53,551 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.ErrorsSummaryConsumer#stopProducing(): errorsSummary produced 0 samples
+2026-11-30 15:00:53,551 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.HitsPerSecondGraphConsumer#stopProducing(): hitsPerSecond produced 0 samples
+2026-11-30 15:00:53,574 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.LatencyVSRequestGraphConsumer#stopProducing(): latencyVsRequest produced 0 samples
+2026-11-30 15:00:53,574 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.SyntheticResponseTimeDistributionGraphConsumer#stopProducing(): syntheticResponseTimeDistribution produced 0 samples
+2026-11-30 15:00:53,574 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.BytesThroughputGraphConsumer#stopProducing(): bytesThroughputOverTime produced 0 samples
+2026-11-30 15:00:53,574 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.CodesPerSecondGraphConsumer#stopProducing(): codesPerSecond produced 0 samples
+2026-11-30 15:00:53,585 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ResponseTimeVSRequestGraphConsumer#stopProducing(): responseTimeVsRequest produced 0 samples
+2026-11-30 15:00:53,585 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.FilterConsumer#stopProducing(): startIntervalControlerFilter produced 8680 samples
+2026-11-30 15:00:53,585 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.TotalTPSGraphConsumer#stopProducing(): totalTPS produced 0 samples
+2026-11-30 15:00:53,585 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ActiveThreadsGraphConsumer#stopProducing(): activeThreadsOverTime produced 0 samples
+2026-11-30 15:00:53,585 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.TimeVSThreadGraphConsumer#stopProducing(): timeVsThreads produced 0 samples
+2026-11-30 15:00:53,596 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ResponseTimeDistributionGraphConsumer#stopProducing(): responseTimeDistribution produced 0 samples
+2026-11-30 15:00:53,597 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.TransactionsPerSecondGraphConsumer#stopProducing(): transactionsPerSecond produced 0 samples
+2026-11-30 15:00:53,599 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ResponseTimePercentilesGraphConsumer#stopProducing(): responseTimePercentiles produced 0 samples
+2026-11-30 15:00:53,618 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ResponseTimePercentilesOverTimeGraphConsumer#stopProducing(): responseTimePercentilesOverTime produced 0 samples
+2026-11-30 15:00:53,618 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ResponseTimeOverTimeGraphConsumer#stopProducing(): responseTimesOverTime produced 0 samples
+2026-11-30 15:00:53,620 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ConnectTimeOverTimeGraphConsumer#stopProducing(): connectTimeOverTime produced 0 samples
+2026-11-30 15:00:53,621 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.LatencyOverTimeGraphConsumer#stopProducing(): latenciesOverTime produced 0 samples
+2026-11-30 15:00:53,622 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.FilterConsumer#stopProducing(): nameFilter produced 18600 samples
+2026-11-30 15:00:53,622 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.FilterConsumer#stopProducing(): dateRangeFilter produced 3720 samples
+2026-11-30 15:00:53,622 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.NormalizerSampleConsumer#stopProducing(): normalizer produced 1240 samples
+2026-11-30 15:00:53,623 INFO o.a.j.r.p.CsvFileSampleSource: produce(): 1240 samples produced in 8s 171 ms on channel 0
+2026-11-30 15:00:53,623 INFO o.a.j.r.d.ReportGenerator: Exporting data using exporter:'json' of className:'org.apache.jmeter.report.dashboard.JsonExporter'
+2026-11-30 15:00:53,665 INFO o.a.j.r.d.JsonExporter: Found data for consumer statisticsSummary in context
+2026-11-30 15:00:53,666 INFO o.a.j.r.d.JsonExporter: Creating statistics for overall
+2026-11-30 15:00:53,666 INFO o.a.j.r.d.JsonExporter: Creating statistics for other transactions
+2026-11-30 15:00:53,667 INFO o.a.j.r.d.JsonExporter: Checking output folder
+2026-11-30 15:00:53,667 INFO o.a.j.r.d.JsonExporter: Writing statistics JSON to C:\Users\rorro\Downloads\03.architectures (2)\library\docs\bench\baseline\report-c100-run2\statistics.json
+2026-11-30 15:00:53,704 INFO o.a.j.r.d.ReportGenerator: Exporting data using exporter:'html' of className:'org.apache.jmeter.report.dashboard.HtmlTemplateExporter'
+2026-11-30 15:00:53,707 INFO o.a.j.r.d.HtmlTemplateExporter: Will generate dashboard in folder: C:\Users\rorro\Downloads\03.architectures (2)\library\docs\bench\baseline\report-c100-run2
+2026-11-30 15:00:53,918 INFO o.a.j.r.d.HtmlTemplateExporter: Report will be generated in: C:\Users\rorro\Downloads\03.architectures (2)\library\docs\bench\baseline\report-c100-run2, creating folder structure
+2026-11-30 15:00:53,920 INFO o.a.j.r.d.TemplateVisitor: Copying folder from 'C:\Users\rorro\Documents\Codex\2026-11-30\ob\work\tools\jmeter\apache-jmeter-5.6.3\bin\report-template' to 'C:\Users\rorro\Downloads\03.architectures (2)\library\docs\bench\baseline\report-c100-run2', got message: C:\Users\rorro\Downloads\03.architectures (2)\library\docs\bench\baseline\report-c100-run2, found non empty folder with following content [C:\Users\rorro\Downloads\03.architectures (2)\library\docs\bench\baseline\report-c100-run2\statistics.json], will be ignored
+2026-11-30 15:00:54,148 INFO o.a.j.JMeter: Dashboard generated
