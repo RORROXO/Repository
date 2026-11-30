@@ -1,0 +1,94 @@
+2026-11-30 15:40:04,003 INFO o.a.j.u.JMeterUtils: Setting Locale to en_EN
+2026-11-30 15:40:05,583 INFO o.a.j.JMeter: Loading user properties from: C:\Users\rorro\Documents\Codex\2026-11-30\ob\work\tools\jmeter\apache-jmeter-5.6.3\bin\user.properties
+2026-11-30 15:40:05,584 INFO o.a.j.JMeter: Loading system properties from: C:\Users\rorro\Documents\Codex\2026-11-30\ob\work\tools\jmeter\apache-jmeter-5.6.3\bin\system.properties
+2026-11-30 15:40:05,584 INFO o.a.j.JMeter: Setting JMeter property: threads=10
+2026-11-30 15:40:05,584 INFO o.a.j.JMeter: Setting JMeter property: ramp=0
+2026-11-30 15:40:05,584 INFO o.a.j.JMeter: Setting JMeter property: duration=60
+2026-11-30 15:40:05,585 INFO o.a.j.JMeter: Setting JMeter property: host=localhost
+2026-11-30 15:40:05,585 INFO o.a.j.JMeter: Setting JMeter property: port=7070
+2026-11-30 15:40:05,589 INFO o.a.j.JMeter: Copyright (c) 1998-2024 The Apache Software Foundation
+2026-11-30 15:40:05,589 INFO o.a.j.JMeter: Version 5.6.3
+2026-11-30 15:40:05,589 INFO o.a.j.JMeter: java.version=26.0.2.1
+2026-11-30 15:40:05,589 INFO o.a.j.JMeter: java.vm.name=OpenJDK 64-Bit Server VM
+2026-11-30 15:40:05,589 INFO o.a.j.JMeter: os.name=Windows 11
+2026-11-30 15:40:05,589 INFO o.a.j.JMeter: os.arch=amd64
+2026-11-30 15:40:05,589 INFO o.a.j.JMeter: os.version=10.0
+2026-11-30 15:40:05,589 INFO o.a.j.JMeter: file.encoding=UTF-8
+2026-11-30 15:40:05,590 INFO o.a.j.JMeter: java.awt.headless=true
+2026-11-30 15:40:05,590 INFO o.a.j.JMeter: Max memory     =1073741824
+2026-11-30 15:40:05,590 INFO o.a.j.JMeter: Available Processors =20
+2026-11-30 15:40:05,601 INFO o.a.j.JMeter: Default Locale=English (EN)
+2026-11-30 15:40:05,602 INFO o.a.j.JMeter: JMeter  Locale=English (EN)
+2026-11-30 15:40:05,602 INFO o.a.j.JMeter: JMeterHome=C:\Users\rorro\Documents\Codex\2026-11-30\ob\work\tools\jmeter\apache-jmeter-5.6.3
+2026-11-30 15:40:05,602 INFO o.a.j.JMeter: user.dir  =C:\Users\rorro\Downloads\03.architectures (2)\library
+2026-11-30 15:40:05,602 INFO o.a.j.JMeter: PWD       =C:\Users\rorro\Downloads\03.architectures (2)\library
+2026-11-30 15:40:05,603 INFO o.a.j.JMeter: IP: 10.186.19.11 Name: LAPTOP-4U2CE4EA FullName: LAPTOP-4U2CE4EA
+2026-11-30 15:40:05,611 INFO o.a.j.s.FileServer: Default base='C:\Users\rorro\Downloads\03.architectures (2)\library'
+2026-11-30 15:40:05,611 INFO o.a.j.s.FileServer: Set new base='C:\Users\rorro\Downloads\03.architectures (2)\library\docs\bench'
+2026-11-30 15:40:05,777 INFO o.a.j.s.SaveService: Testplan (JMX) version: 2.2. Testlog (JTL) version: 2.2
+2026-11-30 15:40:05,798 INFO o.a.j.s.SaveService: Using SaveService properties version 5.0
+2026-11-30 15:40:05,801 INFO o.a.j.s.SaveService: Using SaveService properties file encoding UTF-8
+2026-11-30 15:40:05,803 INFO o.a.j.s.SaveService: Loading file: docs\bench\library.jmx
+2026-11-30 15:40:05,838 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/html is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-11-30 15:40:05,838 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for application/xhtml+xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-11-30 15:40:05,838 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for application/xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-11-30 15:40:05,838 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-11-30 15:40:05,838 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/vnd.wap.wml is org.apache.jmeter.protocol.http.parser.RegexpHTMLParser
+2026-11-30 15:40:05,838 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/css is org.apache.jmeter.protocol.http.parser.CssParser
+2026-11-30 15:40:05,855 INFO o.a.j.JMeter: Creating summariser <summary>
+2026-11-30 15:40:05,862 INFO o.a.j.e.StandardJMeterEngine: Running the test!
+2026-11-30 15:40:05,863 INFO o.a.j.s.SampleEvent: List of sample_variables: []
+2026-11-30 15:40:05,863 INFO o.a.j.s.SampleEvent: List of sample_variables: []
+2026-11-30 15:40:05,867 INFO o.a.j.e.u.CompoundVariable: Note: Function class names must contain the string: '.functions.'
+2026-11-30 15:40:05,867 INFO o.a.j.e.u.CompoundVariable: Note: Function class names must not contain the string: '.gui.'
+2026-11-30 15:40:05,913 INFO o.a.j.JMeter: Running test (1796064005913)
+2026-11-30 15:40:05,928 INFO o.a.j.e.StandardJMeterEngine: Starting ThreadGroup: 1 : REST API Thread Group
+2026-11-30 15:40:05,928 INFO o.a.j.e.StandardJMeterEngine: Starting 10 threads for group REST API Thread Group.
+2026-11-30 15:40:05,928 INFO o.a.j.e.StandardJMeterEngine: Thread will continue on error
+2026-11-30 15:40:05,928 INFO o.a.j.t.ThreadGroup: Starting thread group... number=1 threads=10 ramp-up=0 delayedStart=false
+2026-11-30 15:40:05,934 INFO o.a.j.t.ThreadGroup: Started thread group number 1
+2026-11-30 15:40:05,934 INFO o.a.j.e.StandardJMeterEngine: All thread groups have been started
+2026-11-30 15:40:05,974 INFO o.a.j.t.JMeterThread: Thread started: REST API Thread Group 1-10
+2026-11-30 15:40:05,974 INFO o.a.j.t.JMeterThread: Thread started: REST API Thread Group 1-3
+2026-11-30 15:40:05,974 INFO o.a.j.t.JMeterThread: Thread started: REST API Thread Group 1-4
+2026-11-30 15:40:05,974 INFO o.a.j.t.JMeterThread: Thread started: REST API Thread Group 1-1
+2026-11-30 15:40:05,974 INFO o.a.j.t.JMeterThread: Thread started: REST API Thread Group 1-9
+2026-11-30 15:40:05,974 INFO o.a.j.t.JMeterThread: Thread started: REST API Thread Group 1-6
+2026-11-30 15:40:05,974 INFO o.a.j.t.JMeterThread: Thread started: REST API Thread Group 1-5
+2026-11-30 15:40:05,974 INFO o.a.j.t.JMeterThread: Thread started: REST API Thread Group 1-2
+2026-11-30 15:40:05,974 INFO o.a.j.t.JMeterThread: Thread started: REST API Thread Group 1-8
+2026-11-30 15:40:05,974 INFO o.a.j.t.JMeterThread: Thread started: REST API Thread Group 1-7
+2026-11-30 15:40:05,975 INFO o.a.j.s.FileServer: Stored: book-ids.csv
+2026-11-30 15:40:05,992 INFO o.a.j.p.h.s.HTTPHCAbstractImpl: Local host = LAPTOP-4U2CE4EA
+2026-11-30 15:40:05,995 INFO o.a.j.p.h.s.HTTPHC4Impl: HTTP request retry count = 0
+2026-11-30 15:40:05,996 INFO o.a.j.s.SampleResult: Note: Sample TimeStamps are START times
+2026-11-30 15:40:05,996 INFO o.a.j.s.SampleResult: sampleresult.default.encoding is set to UTF-8
+2026-11-30 15:40:05,996 INFO o.a.j.s.SampleResult: sampleresult.useNanoTime=true
+2026-11-30 15:40:05,996 INFO o.a.j.s.SampleResult: sampleresult.nanoThreadSleep=5000
+2026-11-30 15:40:30,185 INFO o.a.j.r.Summariser: summary +    515 in 00:00:24 =   21.2/s Avg:   410 Min:     0 Max:  4399 Err:     0 (0.00%) Active: 10 Started: 10 Finished: 0
+2026-11-30 15:41:00,003 INFO o.a.j.r.Summariser: summary +    400 in 00:00:30 =   13.4/s Avg:   797 Min:     0 Max:  6679 Err:     0 (0.00%) Active: 10 Started: 10 Finished: 0
+2026-11-30 15:41:00,004 INFO o.a.j.r.Summariser: summary =    915 in 00:00:54 =   16.9/s Avg:   579 Min:     0 Max:  6679 Err:     0 (0.00%)
+2026-11-30 15:41:06,333 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: REST API Thread Group 1-9
+2026-11-30 15:41:06,333 INFO o.a.j.t.JMeterThread: Thread finished: REST API Thread Group 1-9
+2026-11-30 15:41:06,558 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: REST API Thread Group 1-10
+2026-11-30 15:41:06,558 INFO o.a.j.t.JMeterThread: Thread finished: REST API Thread Group 1-10
+2026-11-30 15:41:06,608 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: REST API Thread Group 1-4
+2026-11-30 15:41:06,608 INFO o.a.j.t.JMeterThread: Thread finished: REST API Thread Group 1-4
+2026-11-30 15:41:06,640 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: REST API Thread Group 1-1
+2026-11-30 15:41:06,640 INFO o.a.j.t.JMeterThread: Thread finished: REST API Thread Group 1-1
+2026-11-30 15:41:06,754 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: REST API Thread Group 1-6
+2026-11-30 15:41:06,754 INFO o.a.j.t.JMeterThread: Thread finished: REST API Thread Group 1-6
+2026-11-30 15:41:06,847 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: REST API Thread Group 1-2
+2026-11-30 15:41:06,847 INFO o.a.j.t.JMeterThread: Thread finished: REST API Thread Group 1-2
+2026-11-30 15:41:06,876 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: REST API Thread Group 1-3
+2026-11-30 15:41:06,876 INFO o.a.j.t.JMeterThread: Thread finished: REST API Thread Group 1-3
+2026-11-30 15:41:06,891 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: REST API Thread Group 1-8
+2026-11-30 15:41:06,891 INFO o.a.j.t.JMeterThread: Thread finished: REST API Thread Group 1-8
+2026-11-30 15:41:06,910 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: REST API Thread Group 1-5
+2026-11-30 15:41:06,911 INFO o.a.j.t.JMeterThread: Thread finished: REST API Thread Group 1-5
+2026-11-30 15:41:06,917 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: REST API Thread Group 1-7
+2026-11-30 15:41:06,917 INFO o.a.j.t.JMeterThread: Thread finished: REST API Thread Group 1-7
+2026-11-30 15:41:06,917 INFO o.a.j.e.StandardJMeterEngine: Notifying test listeners of end of test
+2026-11-30 15:41:06,917 INFO o.a.j.s.FileServer: Close: book-ids.csv
+2026-11-30 15:41:06,919 INFO o.a.j.r.Summariser: summary +    161 in 00:00:07 =   23.3/s Avg:   475 Min:     0 Max:  1854 Err:     0 (0.00%) Active: 0 Started: 10 Finished: 10
+2026-11-30 15:41:06,919 INFO o.a.j.r.Summariser: summary =   1076 in 00:01:01 =   17.6/s Avg:   563 Min:     0 Max:  6679 Err:     0 (0.00%)

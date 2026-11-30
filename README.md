@@ -103,7 +103,7 @@ and members.
 
 | Method | Path                         | Description                                     |
 |--------|------------------------------|-------------------------------------------------|
-| GET    | `/books`                     | List all books                                  |
+| GET    | `/books?page=1&size=20`       | List a page of books (size 1–100, ordered by ID) |
 | POST   | `/books`                     | Add a book `{title, author, isbn, totalCopies}` |
 | GET    | `/books/{id}`                | Get one book                                    |
 | GET    | `/members`                   | List all members                                |
@@ -120,6 +120,19 @@ and members.
 
 All responses are JSON. `POST` bodies are JSON; loan/reservation creation passes the IDs as query parameters instead of
 a body.
+
+`GET /books` defaults to page 1 with 20 books per page. The response contains `items`, `page`, `size`, and `total`;
+requests with a page below 1, a size below 1, or a size above 100 return HTTP 400. Pages after the last book return an
+empty `items` array and the catalog's full `total`.
+
+## Performance
+
+Stage 4 implements pagination for `GET /books`. With concurrency 50, the median JMeter p95 fell from 2,391.4 ms to
+169.0 ms (92.9%); the average response bytes reported in JMeter fell from 83,057 to 463 (99.4%). Apache Bench, which
+measures only `GET /books`, recorded 39.27 to 2,159.51 requests/s and p95 from 1,885 to 58 ms. JMeter's median
+`GET /books` throughput at concurrency 50 fell from 5.28 to 2.88 requests/s in its four-endpoint loop; both results
+are retained in the report so the difference is visible. See [the Stage 4 benchmark report](docs/benchmark-stage-4.md)
+for the environment, all concurrency levels, run ranges, charts, and raw evidence.
 
 Add a book:
 

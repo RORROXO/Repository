@@ -1,0 +1,26 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" role="img" aria-labelledby="title desc">
+  <title id="title">JMeter GET /books p95 by concurrency</title>
+  <desc id="desc">Median p95 latency in milliseconds for baseline and after pagination at concurrency 1, 10, 50, and 100. The vertical axis is logarithmic.</desc>
+  <rect width="760" height="420" fill="#fff"/>
+  <text x="380" y="32" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" font-weight="700" fill="#172033">GET /books p95 latency</text>
+  <text x="380" y="52" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#4b5563">JMeter median, milliseconds (log scale)</text>
+  <g stroke="#d8dee9" stroke-width="1">
+    <line x1="90" y1="320" x2="660" y2="320"/><line x1="90" y1="259.5" x2="660" y2="259.5"/><line x1="90" y1="199.5" x2="660" y2="199.5"/><line x1="90" y1="139.5" x2="660" y2="139.5"/><line x1="90" y1="79.5" x2="660" y2="79.5"/>
+  </g>
+  <g stroke="#374151" stroke-width="1.5"><line x1="90" y1="60" x2="90" y2="320"/><line x1="90" y1="320" x2="660" y2="320"/></g>
+  <g font-family="Arial,sans-serif" font-size="12" fill="#374151" text-anchor="end">
+    <text x="80" y="324">1</text><text x="80" y="264">10</text><text x="80" y="204">100</text><text x="80" y="144">1,000</text><text x="80" y="84">10,000</text>
+  </g>
+  <g font-family="Arial,sans-serif" font-size="12" fill="#374151" text-anchor="middle">
+    <text x="125" y="342">1</text><text x="300" y="342">10</text><text x="475" y="342">50</text><text x="650" y="342">100</text>
+    <text x="375" y="365" font-size="13">Concurrency (threads)</text>
+  </g>
+  <polyline points="125,240.1 300,160.0 475,115.9 650,67.1" fill="none" stroke="#2563eb" stroke-width="3"/>
+  <polyline points="125,301.8 300,227.4 475,185.3 650,175.6" fill="none" stroke="#dc2626" stroke-width="3"/>
+  <g fill="#2563eb"><circle cx="125" cy="240.1" r="5"/><circle cx="300" cy="160.0" r="5"/><circle cx="475" cy="115.9" r="5"/><circle cx="650" cy="67.1" r="5"/></g>
+  <g fill="#dc2626"><circle cx="125" cy="301.8" r="5"/><circle cx="300" cy="227.4" r="5"/><circle cx="475" cy="185.3" r="5"/><circle cx="650" cy="175.6" r="5"/></g>
+  <g font-family="Arial,sans-serif" font-size="12" fill="#374151">
+    <line x1="235" y1="393" x2="265" y2="393" stroke="#2563eb" stroke-width="3"/><circle cx="250" cy="393" r="4" fill="#2563eb"/><text x="272" y="397">Baseline</text>
+    <line x1="390" y1="393" x2="420" y2="393" stroke="#dc2626" stroke-width="3"/><circle cx="405" cy="393" r="4" fill="#dc2626"/><text x="427" y="397">After pagination</text>
+  </g>
+</svg>
