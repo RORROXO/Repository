@@ -6,6 +6,7 @@ package cl.ucn.disc.arqsist.library.service;
 
 import cl.ucn.disc.arqsist.library.dao.BookDao;
 import cl.ucn.disc.arqsist.library.model.Book;
+import cl.ucn.disc.arqsist.library.model.Page;
 
 import java.util.List;
 
@@ -13,6 +14,9 @@ import java.util.List;
  * Catalog service: the single owner of the books and their available copy count.
  */
 public final class BookService {
+
+    /** The largest page accepted by the catalog API. */
+    public static final int MAX_PAGE_SIZE = 100;
 
     /**
      * The DAO of the books table.
@@ -35,6 +39,26 @@ public final class BookService {
      */
     public List<Book> listAll() {
         return dao.findAll();
+    }
+
+    /**
+     * Returns a page of books and the total catalog size.
+     *
+     * @param page the one-based page number.
+     * @param size the number of books per page.
+     * @return the requested page.
+     * @throws IllegalArgumentException if the page or size is outside the API limits.
+     */
+    public Page<Book> listPage(int page, int size) {
+        if (page < 1) {
+            throw new IllegalArgumentException("page must be at least 1");
+        }
+        if (size < 1 || size > MAX_PAGE_SIZE) {
+            throw new IllegalArgumentException("size must be between 1 and " + MAX_PAGE_SIZE);
+        }
+
+        long offset = (long) (page - 1) * size;
+        return new Page<>(dao.listPage(offset, size), page, size, dao.count());
     }
 
     /**
